@@ -1,0 +1,8 @@
+B001,The Silent Patient,Alex Michaelides,Borrowed
+B002,Sapiens,Yuval Noah Harari,Borrowed
+B003,Clean Code,Robert C. Martin,Borrowed
+B004,Python Crash Course,Eric Matthes,Borrowed
+B005,The Alchemist,Paulo Coelho,Borrowed
+B006,Atomic Habits,James Clear,Borrowed
+B007,Introduction to Algorithms,Thomas H. Cormen,Borrowed
+B008,Laut Bercerita,Leila S. Chudori,Borrowed
